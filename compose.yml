@@ -49,7 +49,7 @@ services:
       - /bin/maddy
     command: run
   cocoon:
-    image: ghcr.io/haileyok/cocoon:latest@sha256:6de44e10989cfff397280367ceb63152327d4a3d3de00250e9af264cfcb04502
+    image: ghcr.io/haileyok/cocoon:latest@sha256:71c310dd07e90e262f2ae8ffd89a6fefabafb32ab1ffd4558b47b47a6e0db7bb
     restart: unless-stopped
     env_file: etc/cocoon/.env
     volumes:
